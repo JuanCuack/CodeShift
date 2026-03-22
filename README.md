@@ -1,57 +1,109 @@
-🎮 CodeShift: Typing Challenge Engine
+# 🎮 CodeShift
+
 <p align="center">
-<img src="https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Library-Pygame-11eeff?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Architecture-POO-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Version">
+  <img src="https://img.shields.io/badge/Library-Pygame-11eeff?style=for-the-badge" alt="Library">
+  <img src="https://img.shields.io/badge/Architecture-POO-green?style=for-the-badge" alt="Architecture">
+  <img src="https://img.shields.io/badge/Style-8--Bit_Retro-e34c26?style=for-the-badge" alt="Style">
+  <img src="https://img.shields.io/badge/Licencia-MIT-yellow.svg?style=for-the-badge" alt="Licencia">
 </p>
 
-🚀 Resumen del Proyecto
-CodeShift es un simulador educativo desarrollado para fortalecer la precisión y velocidad de digitación en programadores. Inspirado en una estética de oficina retro de 8 bits, el juego desafía al usuario a transcribir líneas de código exactas bajo un sistema de multiplicadores y penalizaciones en tiempo real.
+---
 
+**CodeShift** es un motor de simulación educativa diseñado para potenciar la precisión y velocidad de digitación en entornos de desarrollo. Ambientado en una atmósfera de oficina retro de 8 bits, el sistema desafía al usuario a transcribir sintaxis de programación real bajo un modelo de alta exigencia técnica.
 
-🛠️ Stack Tecnológico
-Lenguaje: Python 3.x.
+Construido íntegramente bajo los estándares de la **Programación Orientada a Objetos (POO)**, este software es la solución ideal para estudiantes que buscan dominar la sintaxis de Python de manera dinámica y gamificada.
 
-Motor Gráfico: Pygame (Manejo de Game Loop, eventos y renderizado).
+---
 
-Persistencia: JSON (Sistema de almacenamiento local de High Scores).
+## 🖼️ Vista Previa (Preview)
 
-🏗️ Arquitectura de Software
-Siguiendo los estándares de Programación Orientada a Objetos (POO) detallados en la documentación técnica, el motor se divide en:
+<p align="center">
+  <img src="assets/images/instructions.png" width="500" alt="CodeShift Gameplay Preview">
+</p>
 
-Encapsulamiento: Uso de atributos privados (__nombre, __puntaje) en la clase Jugador para proteger la integridad de los datos.
+---
 
-Herencia: Implementación de una clase base Desafio extendida por DesafioMecanografia para la gestión de niveles.
+## 💎 Características Principales (Key Features)
 
-Patrón de Gestores: Separación de responsabilidades mediante:
+* **📟 Estética Retro 8-bit:** Interfaz visual inmersiva que utiliza assets personalizados para recrear un monitor de oficina clásico, optimizando la concentración del programador.
 
-GestorJuego: Controla los estados (Menú, Instrucciones, Jugando, Resultados).
+* **🏗️ Arquitectura Robusta (POO):** Diseño modular basado en clases que garantiza la escalabilidad del proyecto:
+    * 🛡️ **Encapsulamiento:** Clase `Jugador` con atributos privados (`__puntaje`, `__errores`) para la protección de datos e integridad de estadísticas.
+    * 🧬 **Herencia Activa:** Implementación de `DesafioMecanografia` extendiendo de una clase base `Desafio`.
 
-GestorUI: Administra el renderizado de fuentes y assets visuales.
+* **⚙️ Motor de Gestión Triple:** Separación de responsabilidades mediante gestores especializados:
+    * 🕹️ **GestorJuego:** Control maestro del Game Loop y estados de la aplicación.
+    * 🎨 **GestorUI:** Renderizado dinámico de interfaces y fuentes *Press Start 2P*.
+    * 🔊 **GestorSonido:** Feedback auditivo mediante efectos de sonido (SFX) para pulsaciones y errores.
 
-GestorSonido: Maneja la retroalimentación auditiva del teclado y errores.
+* **📊 Sistema de Persistencia:** Integración de un motor de guardado en formato **JSON** (`data/scores.json`) que registra el historial de desempeño de forma automática.
 
-🎮 Instrucciones de Ejecución
-Instalar dependencias:
+* **⚡ Multiplicador Dinámico:** Lógica de juego que premia la racha de aciertos y penaliza los errores reduciendo el multiplicador de puntos en tiempo real.
 
-Bash
-pip install pygame
-Lanzar el juego:
+---
 
-Bash
-python main.py
-Controles:
+## 🛠️ Especificaciones Técnicas
 
-ENTER: Navegar por menús y validar líneas de código.
+* **Lenguaje:** Python 3.x
+* **Librería Core:** Pygame (Manejo de eventos, colisiones y multimedia).
+* **Fuentes:** Press Start 2P (Estética pixel-art).
+* **Almacenamiento:** Serialización de datos en JSON.
 
-TECLADO: Escribir las instrucciones exactamente como aparecen en pantalla.
+---
 
-📂 Estructura del Repositorio
-src/: Núcleo de la lógica y clases POO.
+## 🚀 Implementación Rápida
 
-assets/: Recursos multimedia (Imágenes, Fuentes PressStart2P, SFX).
+1. **Clona el repositorio:**
+   ```bash
+   git clone [https://github.com/JuanCuack/CodeShift.git](https://github.com/JuanCuack/CodeShift.git)
+   cd CodeShift
+Organización de Archivos Requerida:
 
-data/: Almacenamiento de scores.json.
+2.  **Organización de Archivos Requerida:**
+    ```text
+    CodeShift/
+    ├── assets/
+    │   ├── fonts/
+    │   ├── images/
+    │   └── sfx/
+    ├── src/
+    │   ├── desafio.py
+    │   ├── gestor_juego.py
+    │   ├── gestor_sonido.py
+    │   ├── gestor_ui.py
+    │   └── jugador.py
+    ├── data/
+    │   └── scores.json
+    ├── main.py
+    ├── requirements.txt
+    ├── LICENSE
+    └── README.md
+    ```
 
-Desarrollador: Juan José Useche Quesada
+3.  **Ejecuta la aplicación:**
+    ```bash
+    pip install -r requirements.txt
+    python main.py
+    ```
+
+---
+
+## 📈 Casos de Uso
+1. **Educación IT:** Herramienta interactiva para laboratorios de programación y práctica de sintaxis.
+
+2. **Entrenamiento de Velocidad:** Benchmark local para mejorar la precisión y KPM (Keys Per Minute).
+
+3. **Base Académica:** Proyecto de referencia para el estudio de POO en Python (Universidad de Cundinamarca).
+
+---
+
+## 📄 Licencia (License)
+Este proyecto está bajo la **Licencia MIT**. Consulta el archivo `LICENSE` para más detalles sobre los derechos de uso y distribución.
+
+---
+
+## 👨‍💻 Autor
+**JuanCuack** - *Software Engineering Student*
+
+---
