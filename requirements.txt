@@ -1,0 +1,23 @@
+# 🎮 CodeShift Engine - Especificaciones de Entorno
+# -----------------------------------------------------------
+# Este motor utiliza la librería externa Pygame para el manejo
+# de eventos, renderizado de 8 bits y gestión de audio (SFX).
+
+# Dependencias Core (Instalación vía 'pip'):
+pygame>=2.5.2
+
+# Compatibilidad de Python:
+# Se requiere Python 3.10 o superior para asegurar el correcto
+# manejo de tipos en la arquitectura POO y compatibilidad con
+# los módulos de sonido de Pygame CE.
+python_version >= "3.10"
+
+# Dependencias del Sistema & Assets:
+# - SDL2 (Incluido en el binario de Pygame)
+# - Soporte para fuentes TrueType (.ttf)
+# - Soporte para archivos de audio (.wav)
+# - Persistencia de datos en formato JSON (Librería estándar)
+
+# Entorno de Desarrollo del Autor:
+# Probado y verificado en Python 3.13.12 (Edición de Microsoft Store)
+# Optimizado para resolución de ventana de 800x600 (Estética Retro)
