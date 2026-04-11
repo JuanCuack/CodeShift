@@ -58,7 +58,6 @@ Construido íntegramente bajo los estándares de la **Programación Orientada a 
    ```bash
    git clone [https://github.com/JuanCuack/CodeShift.git](https://github.com/JuanCuack/CodeShift.git)
    cd CodeShift
-Organización de Archivos Requerida:
 
 2.  **Organización de Archivos Requerida:**
     ```text
